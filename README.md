@@ -14,7 +14,7 @@ The project demonstrates **Facial Emotion Recognition** using **DeepFace**, **Te
 - `requirements.txt`  
   Lists the dependencies and Python version needed to run the project.
 
-  ---
+---
 
 ## ✅ Purpose
 
